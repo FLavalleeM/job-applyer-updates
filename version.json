@@ -1,1 +1,4 @@
-{"version": "1.1.0.0", "what": "Easier problem reports, and a notice when a new version is ready."}
+{
+ "version": "1.2.1.0",
+ "what": "Finds employers for you, reads more job sites, and works better on shared computers."
+}
