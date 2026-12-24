@@ -1,4 +1,4 @@
 {
- "version": "1.2.1.0",
- "what": "Finds employers for you, reads more job sites, and works better on shared computers."
+ "version": "1.4.1.0",
+ "what": "Asks before accepting terms you want to see, never sends an application twice by accident, searches every day by itself, and backs up your data."
 }
